@@ -1,0 +1,83 @@
+{
+  "username": "m9a9",
+  "name": ["Mahmoud", "Abdelsalam"],
+  "role": "Data Analytics",
+  "location": "Madina, KSA",
+  "timeZone": "Asia/Riyadh",
+  "portrait": "portrait.jpg",
+
+  "about": [
+    {
+      "date": "Now",
+      "text": "I currently work as a Retail & Sales Operations Analyst at a Hotel Management Company, specializing in analyzing hotel business performance, sales operations, occupancy and revenue. My role focuses on transforming raw business data into actionable insights that support strategic decision-making, improve hotel performance, and optimize revenue and sales operations."
+    },
+    {
+      "date": "In progress · Hotel Performance Analytics",
+      "text": "An end-to-end analytics project for a hotel: raw CSV exports are loaded into a SQL Server data warehouse (Bronze, Silver, Gold layers, Kimball-style model) and analysed in Power BI. Headline: revenue fell 16.1% between 2023 and 2025. The data points to lower realized room rates (ADR −15.2%) rather than fewer occupied nights (−0.7%), and the cancellation rate peaked at 34.35% in 2024."
+    },
+    {
+      "date": "In progress · Retail Company Analysis",
+      "text": "A leading retail company wants to understand its customers' shopping behavior to improve sales, satisfaction and loyalty, and to know which factors (discounts, reviews, seasons, payment preferences) drive decisions and repeat purchases."
+    },
+    {
+      "date": "Project · IBM Customer Churn",
+      "text": "Customer churn and retention analysis for a telecom company that is losing customers and wants to identify the major causes."
+    }
+  ],
+
+  "stack": [
+    { "name": "Excel", "icon": "line:sheet" },
+    { "name": "SQL", "icon": "line:database" },
+    { "name": "SQL Server", "icon": "line:server" },
+    { "name": "Power BI", "icon": "line:bars" },
+    { "name": "Python", "icon": "si:siPython" },
+    { "name": "pandas", "icon": "si:siPandas" },
+    { "name": "NumPy", "icon": "si:siNumpy" },
+    { "name": "Plotly", "icon": "si:siPlotly" }
+  ],
+
+  "projects": [
+    {
+      "id": "retail",
+      "name": "Retail Company Analysis",
+      "description": "What drives customer spending, satisfaction and repeat purchases in retail.",
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/m9a9/Retail-Company-Analysis"
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel Performance Analytics",
+      "description": "SQL Server warehouse and Power BI: why revenue fell, and what to do about it.",
+      "language": "TSQL",
+      "url": "https://github.com/m9a9/Hotel-Performance-Analytics"
+    },
+    {
+      "id": "churn",
+      "name": "Customer Churn and Retention",
+      "description": "Finding why a telecom company is losing customers.",
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/m9a9/Customer-Churn-and-retention-analysis"
+    },
+    {
+      "id": "more",
+      "name": "More on GitHub",
+      "description": "All my public repositories in one place.",
+      "language": "",
+      "url": "https://github.com/m9a9?tab=repositories"
+    }
+  ],
+
+  "links": [
+    { "id": "github", "label": "GitHub", "icon": "si:siGithub", "url": "https://github.com/m9a9" },
+    { "id": "repos", "label": "Projects", "icon": "line:repo", "url": "https://github.com/m9a9?tab=repositories" },
+    { "id": "linkedin", "label": "LinkedIn", "icon": "line:linkedin", "url": "" },
+    { "id": "email", "label": "Email", "icon": "line:mail", "url": "" }
+  ],
+
+  "footer": "Thanks for visiting",
+
+  "colors": {
+    "dark":  { "card": "#0B0710", "edge": "#24131E", "tube": "#FF2E9A", "soft": "#FF8CC6", "core": "#FFE1F0", "text": "#F7E8F0", "muted": "#A08795", "faint": "#2E1A27" },
+    "light": { "card": "#FFF8FB", "edge": "#F0D9E5", "tube": "#D4006E", "soft": "#E24C98", "core": "#FFFFFF", "text": "#1E0E17", "muted": "#7A6070", "faint": "#F1DCE7" }
+  }
+}
