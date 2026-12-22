@@ -77,7 +77,7 @@
   "footer": "Thanks for visiting",
 
   "colors": {
-    "dark":  { "card": "#0B0710", "edge": "#24131E", "tube": "#FF2E9A", "soft": "#FF8CC6", "core": "#FFE1F0", "text": "#F7E8F0", "muted": "#A08795", "faint": "#2E1A27" },
-    "light": { "card": "#FFF8FB", "edge": "#F0D9E5", "tube": "#D4006E", "soft": "#E24C98", "core": "#FFFFFF", "text": "#1E0E17", "muted": "#7A6070", "faint": "#F1DCE7" }
+    "dark":  { "card": "#070E09", "edge": "#17281B", "tube": "#386641", "soft": "#8BC795", "core": "#E2F6E4", "text": "#EBF6EC", "muted": "#8FA693", "faint": "#1B2F20" },
+    "light": { "card": "#F8FCF8", "edge": "#D8E8DA", "tube": "#386641", "soft": "#4F8A5A", "core": "#FFFFFF", "text": "#0F1D12", "muted": "#5C725F", "faint": "#DCEBDE" }
   }
 }

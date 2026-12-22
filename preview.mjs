@@ -27,7 +27,7 @@ body{margin:0;font:14px system-ui,sans-serif;background:#0d1117;color:#e6edf3}
 body.light{background:#fff;color:#1f2328}
 nav{position:sticky;top:0;display:flex;gap:8px;justify-content:center;padding:10px;background:inherit;z-index:1}
 button{font:inherit;padding:6px 16px;border-radius:6px;border:1px solid #8888;background:none;color:inherit;cursor:pointer}
-button[aria-pressed=true]{background:#d4006e;border-color:#d4006e;color:#fff}
+button[aria-pressed=true]{background:#386641;border-color:#386641;color:#fff}
 main{max-width:846px;margin:0 auto;padding:8px 12px 40px}
 main p{margin:0 0 16px}
 img{max-width:100%;height:auto;vertical-align:top}
